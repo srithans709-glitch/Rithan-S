@@ -1,0 +1,6 @@
+{
+  "name": "Boat Battle",
+  "description": "A 2D naval combat game built with HTML5 Canvas, procedural ocean waves, enemy warboat AI, and cannon combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
